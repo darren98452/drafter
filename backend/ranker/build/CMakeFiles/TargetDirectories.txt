@@ -1,0 +1,3 @@
+/home/darren/projects/drafter/backend/ranker/build/CMakeFiles/tfidf.dir
+/home/darren/projects/drafter/backend/ranker/build/CMakeFiles/edit_cache.dir
+/home/darren/projects/drafter/backend/ranker/build/CMakeFiles/rebuild_cache.dir
