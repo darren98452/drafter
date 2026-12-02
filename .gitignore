@@ -1,0 +1,17 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# C++ build output
+backend/ranker/build/
+*.so
+
+# Debug artefacts
+backend/debug.png
+
+.env
